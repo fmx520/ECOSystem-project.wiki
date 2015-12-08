@@ -2,7 +2,7 @@ Technical Lead (TL) -  Omar Turner
 
 Testing Manager (TM)- Derek 
 
-Programmers - Sarah Halpin, Zachary Himmelsbach, Marlon Roberts
+Programmers - Sarah Halpin, Zachary Himmelsbach, Marlon Roberts, Eric Dittenhauser
 
 Testers - Daniel Blizniak, Shterna Tiefenbrun, Gerald Page, Nathan Malloy, Francis Sheehan, 
 
