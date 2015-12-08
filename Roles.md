@@ -4,7 +4,7 @@ Testing Manager (TM)- Derek
 
 Programmers - Sarah Halpin, Zachary Himmelsbach, Marlon Roberts, Eric Dittenhauser
 
-Testers - Daniel Blizniak, Shterna Tiefenbrun, Gerald Page, Nathan Malloy, Francis Sheehan, 
+Testers - Daniel Blizniak, Shterna Tiefenbrun, Gerald Page, Nathan Malloy, Francis Sheehan, Jon McLellan
 
 Librarian/Research/Glossary - Michael Dinus
 
