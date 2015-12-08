@@ -8,7 +8,7 @@ Testers - Daniel Blizniak, Shterna Tiefenbrun, Gerald Page, Nathan Malloy, Franc
 
 Librarian/Research/Glossary - Michael Dinus
 
-What you do 
+------------------------------------------------------------------------------------------------------------------------
 
 Team roles:
 
